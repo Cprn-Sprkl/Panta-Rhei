@@ -1,7 +1,7 @@
 - type: entity
   abstract: true
   parent: [ClothingUniformSkirtBase, BaseFoldable]
-  id: ClothingUniformSkirtFoldableBase
+  id: ClothingUniformSkirtBaseFoldable
   components:
   - type: Appearance
   - type: Sprite
@@ -220,7 +220,7 @@
     sprite: _Floof/Clothing/Uniforms/flamencodress.rsi
 
 - type: entity
-  parent: ClothingUniformSkirtFoldableBase
+  parent: ClothingUniformSkirtBaseFoldable
   id: ClothingUniformRedDancersGarb
   name: red dancers garb
   description: A red top and matching skirt that reveals a LOT of thigh!
@@ -231,7 +231,7 @@
     sprite: _Floof/Clothing/Uniforms/reddancersgarb.rsi
 
 - type: entity
-  parent: ClothingUniformSkirtFoldableBase
+  parent: ClothingUniformSkirtBaseFoldable
   id: ClothingUniformBandedDancersGarb
   name: banded dancers garb
   description: A red top and matching skirt that rides high but hides the thigh!
