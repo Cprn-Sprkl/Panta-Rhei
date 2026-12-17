@@ -13,8 +13,8 @@
       visible: false
   - type: Foldable
     canFoldInsideContainer: true
-    foldVerbText: fold-verb
-    unfoldVerbText: unfold-verb
+    foldVerbText: fold-removetop-verb
+    unfoldVerbText: fold-addtop-verb
   - type: FoldableClothing
     foldedEquippedPrefix: folded
 
